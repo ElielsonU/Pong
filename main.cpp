@@ -22,12 +22,6 @@ class EnemyAgent
         );
     }
     
-    static bool itIstime()
-    {
-        sf::Rect<float> referenceRect = reference->getGlobalBounds();
-        return referenceRect.size.x + referenceRect.position.x >= windowHalfX;
-    }
-    
     static short getDirection()
     {
         sf::Rect<float> referenceRect = reference->getGlobalBounds();
